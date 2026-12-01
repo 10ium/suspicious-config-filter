@@ -2,7 +2,7 @@
 ================================================
 
 URL: https://raw.githubusercontent.com/Leon406/SubCrawler/refs/heads/main/sub/share/vless
-  تعداد کانفیگ‌های مشکوک: 276
+  تعداد کانفیگ‌های مشکوک: 281
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_68f457a0.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/10ium/V2Hub3/main/merged
@@ -26,6 +26,6 @@ URL: https://raw.githubusercontent.com/Surfboardv2ray/v2ray-worker-sub/refs/head
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_86862696.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/liketolivefree/kobabi/refs/heads/main/sub.txt
-  تعداد کانفیگ‌های مشکوک: 1
+  تعداد کانفیگ‌های مشکوک: 4
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_1fb51da0.txt
 ------------------------------------------------
