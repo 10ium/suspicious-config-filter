@@ -6,11 +6,43 @@ URL: https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_da0c5128.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/Leon406/SubCrawler/refs/heads/main/sub/share/vless
-  تعداد کانفیگ‌های مشکوک: 287
+  تعداد کانفیگ‌های مشکوک: 280
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_68f457a0.txt
 ------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt
+  تعداد کانفیگ‌های مشکوک: 3
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_b2d4e770.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_2.txt
+  تعداد کانفیگ‌های مشکوک: 4
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_9edb0d67.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_3.txt
+  تعداد کانفیگ‌های مشکوک: 2
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_6e7a64b2.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_4.txt
+  تعداد کانفیگ‌های مشکوک: 3
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_8b3a7273.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt
+  تعداد کانفیگ‌های مشکوک: 2
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_1581a0df.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_2.txt
+  تعداد کانفیگ‌های مشکوک: 1
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_76353c58.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_3.txt
+  تعداد کانفیگ‌های مشکوک: 1
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_3e10c282.txt
+------------------------------------------------
+URL: https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_4.txt
+  تعداد کانفیگ‌های مشکوک: 1
+  فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_775f57b6.txt
+------------------------------------------------
 URL: https://raw.githubusercontent.com/10ium/V2Hub3/main/merged
-  تعداد کانفیگ‌های مشکوک: 5
+  تعداد کانفیگ‌های مشکوک: 3
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_40c2e9a9.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/refs/heads/main/output/converted.txt
@@ -18,11 +50,11 @@ URL: https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/refs/heads/ma
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_33dc859a.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/output/US.txt
-  تعداد کانفیگ‌های مشکوک: 4
+  تعداد کانفیگ‌های مشکوک: 6
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_bf977e90.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/output/IR.txt
-  تعداد کانفیگ‌های مشکوک: 1
+  تعداد کانفیگ‌های مشکوک: 2
   فایل جزئیات: ./suspicious_config_details/raw.githubusercontent.com_2a41f390.txt
 ------------------------------------------------
 URL: https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/output/converted.txt
